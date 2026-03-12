@@ -1,0 +1,23 @@
+artifact_path: file:D:/vikasa academy launchpad/vk ml notes/capstone project/dataset/mlruns/116216603142705617/models/m-f12e4c3cf3aa4991b6ed531c4bf2769a/artifacts
+flavors:
+  python_function:
+    config:
+      device: null
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pytorch
+    pickle_module_name: mlflow.pytorch.pickle_module
+    python_version: 3.13.7
+  pytorch:
+    code: null
+    model_data: data
+    pytorch_version: 2.9.0+cpu
+mlflow_version: 3.6.0
+model_id: m-f12e4c3cf3aa4991b6ed531c4bf2769a
+model_size_bytes: 16370735
+model_uuid: m-f12e4c3cf3aa4991b6ed531c4bf2769a
+prompts: null
+run_id: e6ebcf28ef47408ea2747bdbc5263473
+utc_time_created: '2025-11-25 11:33:25.508159'

@@ -1,0 +1,14 @@
+artifact_uri: file:D:/vikasa academy launchpad/vk ml notes/capstone project/dataset/mlruns/116216603142705617/fed86d72a30b4ce4997c70df0e71b47a/artifacts
+end_time: 1764070142260
+entry_point_name: ''
+experiment_id: '116216603142705617'
+lifecycle_stage: active
+run_id: fed86d72a30b4ce4997c70df0e71b47a
+run_name: transfer_resnet18
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764070030907
+status: 3
+tags: []
+user_id: Administrator

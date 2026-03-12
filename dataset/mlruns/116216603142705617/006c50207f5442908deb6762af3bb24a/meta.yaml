@@ -1,0 +1,14 @@
+artifact_uri: file:D:/vikasa academy launchpad/vk ml notes/capstone project/dataset/mlruns/116216603142705617/006c50207f5442908deb6762af3bb24a/artifacts
+end_time: 1764070239698
+entry_point_name: ''
+experiment_id: '116216603142705617'
+lifecycle_stage: active
+run_id: 006c50207f5442908deb6762af3bb24a
+run_name: transfer_mobilenet_v2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764070142363
+status: 3
+tags: []
+user_id: Administrator

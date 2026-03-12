@@ -1,0 +1,10 @@
+artifact_location: file:D:/vikasa academy launchpad/vk ml notes/capstone project/mlruns/726340676060804155/models/m-d09694aef771456aafb3f6b0acd9455c/artifacts
+creation_timestamp: 1764058290297
+experiment_id: '726340676060804155'
+last_updated_timestamp: 1764058297897
+model_id: m-d09694aef771456aafb3f6b0acd9455c
+model_type: null
+name: small_cnn
+source_run_id: 2f461c1fcbf24f989e1b4591a053a6a2
+status: 2
+status_message: null

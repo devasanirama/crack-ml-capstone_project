@@ -1,0 +1,10 @@
+artifact_location: file:D:/vikasa academy launchpad/vk ml notes/capstone project/mlruns/726340676060804155/models/m-8bc1044ae8c74d228f630491dc0efb7e/artifacts
+creation_timestamp: 1764060226619
+experiment_id: '726340676060804155'
+last_updated_timestamp: 1764060233471
+model_id: m-8bc1044ae8c74d228f630491dc0efb7e
+model_type: null
+name: mobilenet_v2_model
+source_run_id: 32dc718532674651a4d1aac607220453
+status: 2
+status_message: null

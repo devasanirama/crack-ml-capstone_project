@@ -1,0 +1,10 @@
+artifact_location: file:D:/vikasa academy launchpad/vk ml notes/capstone project/dataset/mlruns/116216603142705617/models/m-f12e4c3cf3aa4991b6ed531c4bf2769a/artifacts
+creation_timestamp: 1764070405459
+experiment_id: '116216603142705617'
+last_updated_timestamp: 1764070412681
+model_id: m-f12e4c3cf3aa4991b6ed531c4bf2769a
+model_type: null
+name: efficientnet_b0_model
+source_run_id: e6ebcf28ef47408ea2747bdbc5263473
+status: 2
+status_message: null

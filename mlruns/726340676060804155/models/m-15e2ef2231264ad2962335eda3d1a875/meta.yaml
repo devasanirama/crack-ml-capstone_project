@@ -1,0 +1,10 @@
+artifact_location: file:D:/vikasa academy launchpad/vk ml notes/capstone project/mlruns/726340676060804155/models/m-15e2ef2231264ad2962335eda3d1a875/artifacts
+creation_timestamp: 1764219874401
+experiment_id: '726340676060804155'
+last_updated_timestamp: 1764219881002
+model_id: m-15e2ef2231264ad2962335eda3d1a875
+model_type: null
+name: resnet18_model
+source_run_id: 9fd73c06e8b24ec1a1b0a55f2e2e3229
+status: 2
+status_message: null

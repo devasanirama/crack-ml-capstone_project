@@ -1,0 +1,36 @@
+experiment_name: steel_defect_capstone
+seed: 42
+
+data:
+  root_dir: "D:/vikasa academy launchpad/vk ml notes/capstone project/dataset"
+  train_images_subdir: "train/images"
+  train_labels_subdir: "train/labels"
+  val_images_subdir: "valid/images"
+  val_labels_subdir: "valid/labels"
+  max_samples: 300          # capstone: only 300 images
+  img_size: 224
+  batch_size: 32
+  num_workers: 2
+  val_split: 0.2
+
+classes:
+  "0": "Scratch"
+  "1": "Inclusion"
+  "2": "Crazing"
+  "3": "Pitted"
+  "4": "Patch"
+  "5": "Rolled_in"
+
+model:
+  baseline_name: "simple_cnn"
+  transfer_name: "resnet18"      # later you can change to mobilenet_v2 / efficientnet_b0
+  num_classes: 6
+  pretrained: true
+
+train:
+  num_epochs_baseline: 5
+  num_epochs_transfer: 5
+  lr: 0.001
+  weight_decay: 1e-4
+  optimizer: "adam"
+  device: "cuda"                 # will auto-fall back to CPU in code if needed

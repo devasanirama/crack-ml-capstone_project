@@ -1,0 +1,10 @@
+digest: 438c5d52
+name: dataset
+profile: '{"features_shape": [240, 3], "features_size": 720, "features_nbytes": 5760,
+  "targets_shape": [240], "targets_size": 240, "targets_nbytes": 1920}'
+schema: '{"mlflow_tensorspec": {"features": "[{\"type\": \"tensor\", \"tensor-spec\":
+  {\"dtype\": \"float64\", \"shape\": [-1, 3]}}]", "targets": "[{\"type\": \"tensor\",
+  \"tensor-spec\": {\"dtype\": \"int64\", \"shape\": [-1]}}]"}}'
+source: '{"tags": {"mlflow.user": "Administrator", "mlflow.source.name": "training_simple_cnn.py",
+  "mlflow.source.type": "LOCAL"}}'
+source_type: code

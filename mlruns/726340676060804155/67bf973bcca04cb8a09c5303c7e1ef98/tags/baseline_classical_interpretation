@@ -1,0 +1,1 @@
+RandomForest on contour features; LogisticRegression as linear baseline (if trainable)

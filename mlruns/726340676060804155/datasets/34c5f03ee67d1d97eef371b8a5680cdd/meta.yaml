@@ -1,0 +1,8 @@
+digest: 48b71f91
+name: dataset
+profile: '{"features_shape": [60, 3], "features_size": 180, "features_nbytes": 1440}'
+schema: '{"mlflow_tensorspec": {"features": "[{\"type\": \"tensor\", \"tensor-spec\":
+  {\"dtype\": \"float64\", \"shape\": [-1, 3]}}]", "targets": null}}'
+source: '{"tags": {"mlflow.user": "Administrator", "mlflow.source.name": "training_simple_cnn.py",
+  "mlflow.source.type": "LOCAL"}}'
+source_type: code
